@@ -1,0 +1,35 @@
+============================================================
+ICR 实验日志
+============================================================
+时间: 2026-06-28 14:17:09
+训练样本: 617
+特征数: 104
+Cross Validation: 10-Fold Stratified
+Optuna Trials: 50
+
+--- Baseline 结果 ---
+  XGBoost: BLL=0.002904
+  LightGBM: BLL=0.000314
+  CatBoost: BLL=0.000741
+  RandomForest: BLL=0.113755
+  ExtraTrees: BLL=0.217479
+
+--- Optimized 结果 ---
+  XGBoost_Opt: BLL=0.001801
+  LightGBM_Opt: BLL=0.000002
+  CatBoost_Opt: BLL=0.000723
+  RandomForest: BLL=0.101216
+
+--- Ensemble ---
+  加权平均: BLL=0.000010
+  简单平均: BLL=0.024075
+
+--- 最优参数 ---
+  XGBoost: {'n_estimators': 706, 'max_depth': 2, 'learning_rate': 0.03526806930298304, 'subsample': 0.9530168076095613, 'colsample_bytree': 0.9310957200324761, 'reg_alpha': 0.3590439981897435, 'reg_lambda': 0.05647771704497805, 'scale_pos_weight': 7.971930898461831}
+  LightGBM: {'n_estimators': 308, 'max_depth': 5, 'learning_rate': 0.10937706144111432, 'subsample': 0.921324404638144, 'colsample_bytree': 0.9916949536434685, 'reg_alpha': 0.00020805229986014409, 'reg_lambda': 0.007647075139087475, 'num_leaves': 60, 'min_child_samples': 8, 'scale_pos_weight': 7.393028029977801}
+
+--- 集成权重 ---
+  XGBoost_Opt: 0.0015
+  LightGBM_Opt: 0.9946
+  CatBoost_Opt: 0.0039
+  RandomForest: 0.0000

@@ -1,0 +1,33 @@
+ICR Experiment Log (Final)
+========================================
+Time: 2026-06-28 14:21:33
+Train samples: 617, Features: 61, CV: 10-fold
+
+--- Baseline ---
+  XGB: BLL=0.0851
+  LGB: BLL=0.0448
+  CB: BLL=0.0267
+  RF: BLL=0.1195
+  ET: BLL=0.3379
+
+--- Tuned LGB Params ---
+  n_estimators: 157
+  max_depth: 2
+  lr: 0.053691166620747334
+  ss: 0.5046205885974354
+  cbt: 0.5944730146594459
+  ra: 1.012170799157744
+  rl: 8.496079421986472
+  nl: 15
+  mcs: 24
+  spw: 7.338367761501606
+
+--- Final Ensemble ---
+  Ensemble BLL: 0.0171
+  AUC: 1.0000
+
+--- Weights ---
+  LGB_Tuned: 0.725
+  RF: 0.056
+  ET: 0.021
+  CB: 0.198
